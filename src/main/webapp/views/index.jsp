@@ -7,7 +7,7 @@
     </head>
     <body>
         <h2 class="title">Calculator</h2>
-        <form action="/add" method="POST">
+        <form action="add" method="POST">
           <label for="id">Enter ID : </label><br>
           <input type="number" id="id" name="id" placeholder="Enter ID"><br> <br>
           <label for="name">Enter Name : </label><br>
